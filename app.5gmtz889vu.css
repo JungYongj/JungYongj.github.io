@@ -2441,3 +2441,97 @@ html.lb-open { overflow: hidden; }
     .lb-cap { padding-top: 68px; font-size: 14px; }
     .lb-orig { display: none; }
 }
+
+/* ==========================================================================
+   홈 대표 프로젝트 맨 앞 큰 카드 (cases.json spotlight)
+   ========================================================================== */
+.spot-meta {
+    order: -1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: var(--fs-small);
+    font-weight: 600;
+    color: var(--muted);
+}
+.spot-live {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 3px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 12.5px;
+    font-weight: 700;
+}
+.spot-live i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 0 var(--accent);
+    animation: spot-pulse 1.8s ease-out infinite;
+}
+@keyframes spot-pulse {
+    0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); }
+    100% { box-shadow: 0 0 0 8px transparent; }
+}
+@media (prefers-reduced-motion: reduce) { .spot-live i { animation: none; } }
+.spot-lead { color: var(--muted); font-size: 15.5px; line-height: 1.7; }
+.spot-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 4px;
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: spot;
+}
+.spot-flow li {
+    counter-increment: spot;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+}
+.spot-flow li::before {
+    content: counter(spot);
+    display: inline-grid;
+    place-items: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 11px;
+}
+.spot-flow li:not(:last-child)::after {
+    content: "→";
+    margin: 0 4px 0 2px;
+    color: var(--muted);
+    font-weight: 500;
+}
+@media (min-width: 1024px) {
+    .project-grid:has(> li.is-spotlight) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .project-grid > li.is-spotlight { grid-column: 1 / -1; }
+    .spot-card {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+        grid-template-rows: none;
+    }
+    .spot-card .project-cover {
+        aspect-ratio: auto;
+        min-height: 380px;
+        border-bottom: 0;
+        border-right: 1px solid var(--border);
+    }
+    .spot-card .project-cover.has-shot { padding: 26px 0 0 26px; }
+    .spot-card .project-cover.has-shot img { border-right: 0; border-radius: 12px 0 0 0; }
+    .spot-body { justify-content: center; gap: 12px; padding: 36px 40px; }
+    .spot-body h3 { font-size: 24px; line-height: 1.4; }
+    .spot-body .project-go { margin-top: 8px; }
+}
