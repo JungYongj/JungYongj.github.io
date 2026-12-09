@@ -12,7 +12,7 @@
     <meta name="theme-color" content="#2F3C8F"><meta name="robots" content="noindex, nofollow"><script src="js/theme.h8z3tpxftx.js"></script>
     
     <link rel="stylesheet" href="css/tokens.ky7bestf1s.css" />
-    <link rel="stylesheet" href="app.zdqm9ex8en.css" />
+    <link rel="stylesheet" href="app.n47nifmm23.css" />
     <link rel="stylesheet" href="Portfolio.Web.n6bfeco9po.styles.css" />
     <link rel="icon" href="favicon.pjfcrfaqp0.svg" type="image/svg&#x2B;xml" />
     <title>배포 도우미 · 개발 도구 · 정용재</title><meta name="description" content="여러 법인의 운영 Jenkins를 한 화면에서 점검하고, 사람이 고른 job만 정해진 순서로 배포하는 Windows 도구입니다." /></head>
@@ -60,7 +60,8 @@
             <h1>배포 도우미</h1>
             <p class="tool-summary">여러 법인의 운영 Jenkins를 한 화면에서 점검하고, 사람이 고른 job만 정해진 순서로 배포하는 Windows 도구입니다.</p>
             <ul class="tool-facts" aria-label="규모"><li>스크립트 약 4,400줄</li><li>점검 80초 → 6초</li><li>실제 배포 10회 · job 25건 성공</li></ul>
-            <p class="entry-tech case-tech">PowerShell · WinForms · Jenkins REST API · git</p></header>
+            <p class="entry-tech case-tech">PowerShell · WinForms · Jenkins REST API · git</p>
+            <p><a class="btn btn-primary" href="tool-deploy-helper.html#demo">체험판 눌러 보기 <svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></p></header>
 
         <div class="container case-body"><section class="case-gallery" id="screens" data-gallery aria-roledescription="carousel" aria-label="배포 도우미 작업 화면"><div class="gal-stage"><ul class="gal-track" data-gal-track tabindex="0" aria-label="작업 화면 목록 (좌우 화살표로 넘기기)"><li class="gal-slide" data-gal-slide aria-roledescription="slide" aria-label="1 / 5"><figure><a class="gal-frame" href="media/tools/deploy-helper/01.jpg" target="_blank" rel="noopener" aria-label="점검 결과 — 줄마다 가능·확인·불가와 같이 나갈 커밋·Java 변경을 보여 줍니다 (시험용 가짜 Jenkins, 이름·커밋 내용은 가림) — 크게 보기" data-gal-open="0"><img src="media/tools/deploy-helper/01.jpg" alt="점검 결과 — 줄마다 가능·확인·불가와 같이 나갈 커밋·Java 변경을 보여 줍니다 (시험용 가짜 Jenkins, 이름·커밋 내용은 가림)" loading="eager" decoding="async" /></a>
                             <figcaption><span class="gal-num">01</span> 점검 결과 — 줄마다 가능·확인·불가와 같이 나갈 커밋·Java 변경을 보여 줍니다 (시험용 가짜 Jenkins, 이름·커밋 내용은 가림)</figcaption></figure></li><li class="gal-slide" data-gal-slide aria-roledescription="slide" aria-label="2 / 5"><figure><a class="gal-frame" href="media/tools/deploy-helper/02.jpg" target="_blank" rel="noopener" aria-label="커밋 목록 — 이번에 같이 나갈 커밋을 영역(화면·쿼리·Java)과 함께 보고, 다른 사람 것·Java 바뀐 것만 골라 봅니다 — 크게 보기" data-gal-open="1"><img src="media/tools/deploy-helper/02.jpg" alt="커밋 목록 — 이번에 같이 나갈 커밋을 영역(화면·쿼리·Java)과 함께 보고, 다른 사람 것·Java 바뀐 것만 골라 봅니다" loading="lazy" decoding="async" /></a>
@@ -71,6 +72,10 @@
                     <p class="gal-count" aria-live="polite"><strong data-gal-current>1</strong> / 5</p>
                     <button type="button" class="gal-btn" data-gal-next aria-label="다음 화면"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div>
                 <ol class="gal-thumbs" aria-label="화면 바로 가기"><li><button type="button" class="gal-thumb is-active" data-gal-go="0" aria-label="1번 화면: 점검 결과 — 줄마다 가능·확인·불가와 같이 나갈 커밋·Java 변경을 보여 줍니다 (시험용 가짜 Jenkins, 이름·커밋 내용은 가림)" aria-current="true"><img src="media/tools/deploy-helper/01.jpg" alt loading="lazy" decoding="async" /></button></li><li><button type="button" class="gal-thumb" data-gal-go="1" aria-label="2번 화면: 커밋 목록 — 이번에 같이 나갈 커밋을 영역(화면·쿼리·Java)과 함께 보고, 다른 사람 것·Java 바뀐 것만 골라 봅니다"><img src="media/tools/deploy-helper/02.jpg" alt loading="lazy" decoding="async" /></button></li><li><button type="button" class="gal-thumb" data-gal-go="2" aria-label="3번 화면: 배포 확인창 — 실행 순서·확인할 점·빠지는 서버를 읽고, DB 변경 반영 체크와 DEPLOY 입력이 있어야 시작합니다"><img src="media/tools/deploy-helper/03.jpg" alt loading="lazy" decoding="async" /></button></li><li><button type="button" class="gal-thumb" data-gal-go="3" aria-label="4번 화면: 배포 끝 — 1번 서버가 끝난 뒤 2번이 이어서 진행되고, 실패한 줄은 사유와 함께 표시됩니다"><img src="media/tools/deploy-helper/04.jpg" alt loading="lazy" decoding="async" /></button></li><li><button type="button" class="gal-thumb" data-gal-go="4" aria-label="5번 화면: 서버 상태 — Jenkins·MES·SRM 응답을 서버별로 한 번에 확인합니다"><img src="media/tools/deploy-helper/05.jpg" alt loading="lazy" decoding="async" /></button></li></ol></div><p class="gal-note">고객 정보는 모자이크로 가렸습니다 · 화면을 누르시면 크게 보실 수 있습니다</p></section>
+
+            <section class="case-section demo-section" id="demo" aria-labelledby="demo-title"><p class="section-kicker">직접 눌러 보기</p>
+                <h2 id="demo-title">체험판</h2>
+                <div class="demo" data-demo="deploy-helper"><p class="muted">자바스크립트를 켜면 이 자리에서 버튼을 눌러 볼 수 있습니다.</p></div></section>
 
             <section class="case-section case-story" id="why" aria-labelledby="why-title"><p class="section-kicker">왜 만들었나</p>
                 <h2 id="why-title">필요했던 이유</h2>
@@ -114,4 +119,5 @@
     <a href="index.html" class="reload" b-naqy9it6a0>다시 불러오기</a>
     <span class="dismiss" b-naqy9it6a0>✕</span></div>
         <blazor-focus-on-navigate selector="h1"></blazor-focus-on-navigate>
-    <script src="js/site.bggxq6guwe.js" defer></script></body></html>
+    <script src="js/site.bggxq6guwe.js" defer></script>
+    <script src="js/demo.fdaksn8h89.js" defer></script></body></html>

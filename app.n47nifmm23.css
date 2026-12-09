@@ -2563,3 +2563,89 @@ html.lb-open { overflow: hidden; }
 @media (max-width: 479px) {
     .tool.applied { padding: 20px; }
 }
+
+/* ---------- 개발 도구 체험판 (js/demo.js) ---------- */
+.demo [hidden] { display: none !important; }
+.demo-section { scroll-margin-top: calc(var(--header-h) + 16px); }
+.demo { display: grid; gap: 14px; padding: 20px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-md); min-width: 0; }
+.demo-note { margin: 0; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--primary-soft); font-size: var(--fs-small); line-height: 1.6; }
+.demo-bar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; }
+.demo-bar .demo-reset { margin-left: auto; }
+.demo-field { display: grid; gap: 4px; min-width: 0; font-size: var(--fs-small); }
+.demo-field-label { font-weight: 600; font-family: var(--font-mono); font-size: 13px; }
+.demo-field small { font-size: 12px; }
+.demo-input { min-height: 38px; padding: 6px 10px; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-family: var(--font-mono); font-size: 14px; min-width: 0; }
+.demo-input:focus-visible, .demo-btn:focus-visible, .demo-tab:focus-visible, .demo-flow-code:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.demo-scan { width: min(320px, 100%); }
+.demo-btn { min-height: 38px; padding: 6px 16px; border: 1px solid var(--primary); border-radius: 8px; background: var(--primary); color: var(--on-primary); font: inherit; font-weight: 600; font-size: 14px; cursor: pointer; }
+.demo-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.demo-btn-ghost { background: transparent; color: var(--primary); }
+.demo-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); overflow-x: auto; }
+.demo-tab { padding: 8px 14px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); font: inherit; font-weight: 600; font-size: 14px; cursor: pointer; white-space: nowrap; }
+.demo-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--primary); }
+.demo-pane { display: grid; gap: 12px; min-width: 0; }
+.demo-grid { display: grid; gap: 16px; min-width: 0; }
+@media (min-width: 900px) { .demo-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+.demo-col { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.demo-form { display: grid; gap: 10px; }
+.demo-out { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.demo-verdict { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.demo-sub { margin: 4px 0 0; font-size: 13px; font-weight: 700; color: var(--muted); }
+.demo-small { margin: 0; font-size: var(--fs-small); line-height: 1.6; }
+.demo-pre { margin: 0; padding: 10px 12px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); font-family: var(--font-mono); font-size: 12.5px; line-height: 1.5; overflow-x: auto; white-space: pre; }
+.demo-badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border-strong); background: var(--bg); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.demo-badge-icon { font-weight: 800; }
+.demo-badge.is-ok { border-color: #2F7D4F; }
+.demo-badge.is-ok .demo-badge-icon { color: #2F7D4F; }
+.demo-badge.is-ng { border-color: #B3261E; border-width: 2px; }
+.demo-badge.is-ng .demo-badge-icon { color: #B3261E; }
+.demo-badge.is-warn { border-style: dashed; border-color: var(--accent-ink); }
+.demo-badge.is-warn .demo-badge-icon { color: var(--accent-ink); }
+.demo-badge.is-run .demo-badge-icon { animation: demo-blink 1s steps(2) infinite; }
+:root[data-theme="dark"] .demo-badge.is-ok, :root[data-theme="dark"] .demo-badge.is-ok .demo-badge-icon { border-color: #7BD49B; color: #7BD49B; }
+:root[data-theme="dark"] .demo-badge.is-ng, :root[data-theme="dark"] .demo-badge.is-ng .demo-badge-icon { border-color: #FF9A92; color: #FF9A92; }
+:root[data-theme="dark"] .demo-badge { color: var(--text); }
+@keyframes demo-blink { 50% { opacity: 0.2; } }
+@media (prefers-reduced-motion: reduce) { .demo-badge.is-run .demo-badge-icon { animation: none; } }
+.demo-lockinfo { display: inline-flex; align-items: center; min-height: 38px; }
+.demo-check { display: inline-flex; gap: 6px; align-items: center; min-height: 38px; font-size: var(--fs-small); }
+.demo-table-wrap { overflow-x: auto; min-width: 0; }
+.demo-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.demo-table th, .demo-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.demo-table th { font-weight: 700; color: var(--muted); white-space: nowrap; }
+.demo-table td { font-family: var(--font-mono); }
+.demo-table td.is-changed { background: var(--accent-soft); font-weight: 700; }
+.demo-changed { font-family: var(--font-sans); font-size: 12px; color: var(--accent-ink); }
+.demo-steps { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.demo-step { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; }
+.demo-step.is-ng { border-color: #B3261E; border-width: 2px; }
+.demo-step-msg { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+.demo-step.is-ng .demo-step-msg { color: var(--text); font-weight: 600; }
+.demo-rules { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.demo-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.demo-confirm { display: grid; gap: 10px; padding: 16px; border: 2px solid var(--primary); border-radius: var(--radius-sm); background: var(--bg); }
+.demo-confirm h3 { margin: 0; font-size: 17px; }
+.demo-confirm ol { padding-left: 1.3em; }
+.demo-flow-step { border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+.demo-flow-head { display: flex; gap: 8px; align-items: center; padding: 8px 12px; background: var(--primary-soft); font-size: 14px; }
+.demo-flow-no { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--primary); color: var(--on-primary); font-size: 12px; font-weight: 700; }
+.demo-flow-codes { display: flex; flex-wrap: wrap; gap: 10px; padding: 12px; }
+.demo-flow-code { position: relative; display: grid; gap: 4px; justify-items: center; width: 190px; padding: 10px 8px 8px; border: 1px solid var(--border-strong); border-radius: 8px; background: #fff; color: #111; font: inherit; cursor: pointer; }
+.demo-flow-code small { font-size: 12px; font-weight: 600; color: #333; }
+.demo-flow-code.is-scanned { border: 3px solid #1F5FD1; padding: 8px 6px 6px; }
+.demo-flow-code.is-scanned::after { content: "✓ 스캔"; position: absolute; top: 4px; right: 6px; font-size: 11px; font-weight: 700; color: #1F5FD1; }
+.demo-flow-ord { position: absolute; top: 4px; left: 6px; padding: 0 5px; border-radius: 4px; background: #10202F; color: #fff; font-size: 11px; font-weight: 700; }
+.demo-barcode { display: grid; gap: 2px; justify-items: center; width: 100%; }
+.demo-c128 { width: 100%; height: 56px; }
+.demo-barcode.is-small .demo-c128 { height: 44px; }
+.demo-barcode code { font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: #111; }
+.demo-label-wrap { display: grid; gap: 8px; justify-items: start; }
+.demo-label { display: grid; gap: 8px; width: min(380px, 100%); padding: 14px 16px; border: 2px solid #111; border-radius: 6px; background: #fff; color: #111; cursor: pointer; }
+.demo-label-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #111; padding-bottom: 6px; }
+.demo-label dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; font-size: 14px; }
+.demo-label dt { color: #444; }
+.demo-label dd { margin: 0; font-family: var(--font-mono); font-weight: 700; }
+@media (max-width: 599px) { .demo { padding: 14px; } .demo-flow-code { width: calc(50% - 5px); } }
+select.demo-input { font-family: var(--font-sans); }
+.demo-table.is-sans td { font-family: var(--font-sans); }
+.demo-scan { width: 300px; max-width: 100%; }
